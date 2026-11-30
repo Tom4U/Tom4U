@@ -51,18 +51,18 @@ _Based on current GitHub repository activity._
 <!--START_LANG_STATS-->
 | Language | Usage |
 |---------|--------|
-| C# | ██████████████████████ 45.9% |
-| JavaScript | ██████████████ 28.9% |
+| C# | ██████████████████████ 45.5% |
+| JavaScript | ██████████████ 28.8% |
 | TypeScript | ████ 9.7% |
-| Go | █ 3.7% |
-| CSS | █ 3.7% |
+| Go | █ 3.8% |
+| CSS | █ 3.6% |
 | Python | █ 2.6% |
-| PowerShell | ▏ 1.4% |
+| PowerShell | ▏ 1.6% |
 | Vue | ▏ 0.8% |
 | HTML | ▏ 0.8% |
+| Shell | ▏ 0.6% |
 | Rust | ▏ 0.6% |
 | Gherkin | ▏ 0.6% |
-| Shell | ▏ 0.4% |
 | XSLT | ▏ 0.2% |
 | Java | ▏ 0.2% |
 | Astro | ▏ 0.1% |
