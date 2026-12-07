@@ -54,11 +54,11 @@ _Based on current GitHub repository activity._
 | C# | ██████████████████████ 45.5% |
 | JavaScript | ██████████████ 28.8% |
 | TypeScript | ████ 9.7% |
-| Go | █ 3.8% |
+| Go | █ 3.7% |
 | CSS | █ 3.6% |
 | Python | █ 2.6% |
 | PowerShell | ▏ 1.6% |
-| Vue | ▏ 0.8% |
+| Vue | ▏ 0.9% |
 | HTML | ▏ 0.8% |
 | Shell | ▏ 0.6% |
 | Rust | ▏ 0.6% |
